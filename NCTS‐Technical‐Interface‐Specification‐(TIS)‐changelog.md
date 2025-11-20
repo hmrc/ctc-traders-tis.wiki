@@ -1,25 +1,23 @@
-# Version 2.0 - 28/09/2025
+# Version 1.0 - 20/11/2025
 
-## Version 1.0 - 28/08/2025
+## IE007 - Arrival Notification
 
-### IE007 - Arrival Notification
-
-#### Deleted
+### Deleted
 
 | Key                               | Description                      |
 |-----------------------------------|----------------------------------|
 | CONSIGNMENT > INCIDENT            | Data item has been fully removed |
 | TRANSIT OPERATION > Incident Flag | Data item has been fully removed |
 
-#### Updated
+### Updated
 
 | Key                                                           | Description                                   |
 |---------------------------------------------------------------|-----------------------------------------------|
 | TRADER AT DESTINATION > Communication language at destination | Rule 'R0100' has been changed to rule 'G0100' |
 
-### IE013 - Declaration Amendment
+## IE013 - Declaration Amendment
 
-#### DELETED
+### DELETED
 
 | Path                                                                                    | Description                                                                                    |
 |-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
@@ -107,7 +105,7 @@
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM  > ADDITIONAL INFORMATION > Code                   | Rule 'B1814' has been deleted.                                                                 |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM  > TRANSPORT CHARGES > Method of payment           | Full data item has been removed and code list 'CL116' has been deleted.                        |
 
-#### UPDATED
+### UPDATED
 
 | Path                                                                           | Description                                                                                                  |
 |--------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
@@ -124,15 +122,15 @@
 | ACTIVE BORDER TRANSPORT MEANS > Nationality                                    | Rule 'B1850' and 'B2101' has been deleted, Optional ('O') has been changed to Required ('R')                 |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM  > COMMODITY > GOODS MEASURE > Gross mass | Rule 'B1860', 'B2101' and 'E1109' has been deleted, Optional ('O') has been changed to Required ('R')        |
 
-#### NEW
+### NEW
 
 | Path                                       | Description                                                     |
 |--------------------------------------------|-----------------------------------------------------------------|
 | HOUSE CONSIGNMENT > Country of destination | Rule 'E1301' has been deleted and new rule G0002 has been added |
 
-### IE015 - Declaration Data
+## IE015 - Declaration Data
 
-#### DELETED
+### DELETED
 
 | Path                                                                                               | Description                                                                                      |
 |----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
@@ -220,7 +218,7 @@
 | TRANSPORT DOCUMENT > Type                                                                          | with code list 'CL754' and rule 'G0057' has been deleted.                                        |
 | TRANSPORT DOCUMENT > Reference number                                                              | Rule 'E1104' and 'G0321' has been deleted.                                                       |
 
-#### UPDATED
+### UPDATED
 
 | Path                                                                                      | Description                                                                                               |
 |-------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
@@ -238,32 +236,32 @@
 | ACTIVE BORDER TRANSPORT MEANS > Nationality                                               | Rule 'B1850' and 'B2101' is deleted, Optional ('O') has been changed to Required ('R')                    |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > COMMODITY > GOODS MEASURE > Gross mass | Rule 'B1860', 'B2101', and 'E1109' is deleted, Optional ('O') has been changed to Required ('R')          |
 
-### IE019 Discrepancies
+## IE019 Discrepancies
 
-#### New
+### New
 
 | Path                              | Description                 |
 |-----------------------------------|-----------------------------|
 | GUARANTOR > Identification number | Rule 'R0860' has been added |
 
-#### Updated
+### Updated
 
 | Path                              | Description                                       |
 |-----------------------------------|---------------------------------------------------|
 | GUARANTOR > Identification number | Optional ('O') has been changed to Required ('R') |
 
-### IE025 Goods Release Notification
+## IE025 Goods Release Notification
 
-#### New
+### New
 
 | Path                           | Description                 |
 |--------------------------------|-----------------------------|
 | PACKAGING > Type of packages   | Rule 'R0220' has been added |
 | PACKAGING > Number of packages | Rule 'R0219' has been added |
 
-### IE029 Release For Transit
+## IE029 Release For Transit
 
-#### DELETED
+### DELETED
 
 | Path                                                                         | Description                                                             |
 |------------------------------------------------------------------------------|-------------------------------------------------------------------------|
@@ -280,36 +278,36 @@
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > TRANSPORT DOCUMENT                    | Full data group has been removed                                        |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > TRANSPORT CHARGES > Method of payment | Required field has been removed with code list 'CL116' has been deleted |
 
-#### UPDATED
+### UPDATED
 
 | Path                                                    | Description                                        |
 |---------------------------------------------------------|----------------------------------------------------|
 | TRANSIT OPERATION > Communication language at departure | Rule 'R0100' has been changed to 'G0100'           |
 | CONSIGNMENT> PLACE OF LOADING                           | Required ('R') has been changed to Dependent ('D') |
 
-#### NEW
+### NEW
 
 | Path                          | Description                 |
 |-------------------------------|-----------------------------|
 | CONSIGNMENT> PLACE OF LOADING | Rule 'C0410' has been added |
 
-### IE035 Recovery Notification
+## IE035 Recovery Notification
 
-#### Updated
+### Updated
 
 | Path                              | Description                                       |
 |-----------------------------------|---------------------------------------------------|
 | GUARANTOR > Identification number | Optional ('O') has been changed to Required ('R') |
 
-#### New
+### New
 
 | Path                              | Description                 |
 |-----------------------------------|-----------------------------|
 | GUARANTOR > Identification number | Rule 'R0860' has been added |
 
-### IE043 Unloading Permission
+## IE043 Unloading Permission
 
-#### DELETED
+### DELETED
 
 | Path                                                            | Description                   |
 |-----------------------------------------------------------------|-------------------------------|
@@ -319,7 +317,7 @@
 | HOUSE CONSIGNMENT > PREVIOUS DOCUMENT > Type                    | Rule 'G0991' has been deleted |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > PREVIOUS DOCUMENT > Type | Rule 'G0991' has been deleted |
 
-#### UPDATED
+### UPDATED
 
 | Path                                                                 | Description                                    |
 |----------------------------------------------------------------------|------------------------------------------------|
@@ -328,7 +326,7 @@
 | COMMODITY CODE                                                       | Rule 'C0153' has been changed to 'C0154'       |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > Country | code list 'CL248' has been changed to 'CL199'. |
 
-#### NEW
+### NEW
 
 | Path                                                              | Description                                                                   |
 |-------------------------------------------------------------------|-------------------------------------------------------------------------------|
@@ -340,22 +338,22 @@
 | HOUSE CONSIGNMENT > Reference number UCR                          | New 'Dependent' field with Rules 'C0502' and 'G0002' has been added           |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > Reference number UCR       | New 'Dependent' field with Rules 'C0502', 'G0002', and 'G0062' has been added |
 
-### IE044 Unloading Remarks
+## IE044 Unloading Remarks
 
-#### DELETED
+### DELETED
 
 | Path                                                  | Description                                                                                |
 |-------------------------------------------------------|--------------------------------------------------------------------------------------------|
 | CONSIGNMENT > TRANSPORT EQUIPMENT > SEAL > Identifier | Required ('R') field has been changed to Optional ('O') field and Rule 'R0107' is deleted. |
 | CONSIGNMENT > TRANSPORT DOCUMENT > Type               | Rule 'G0057' has been deleted                                                              |
 
-#### UPDATED
+### UPDATED
 
 | Path                                                                                | Description                                                       |
 |-------------------------------------------------------------------------------------|-------------------------------------------------------------------|
 | CONSIGNMENT > TRANSPORT EQUIPMENT > GOODS REFERENCE > Declaration goods item number | data field has been changed from Required ('R') to Optional ('O') |
 
-#### NEW
+### NEW
 
 | Path                                                                                    | Description                                                                      |
 |-----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
@@ -366,61 +364,61 @@
 | HOUSE CONSIGNMENT > Reference number UCR                                                | New 'Optional' field has been added with Rule 'G0360'.                           |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > Reference number UCR                             | New 'Optional' field has been added with Rule 'G0360'.                           |
 
-### IE045 Write-Off Notification
+## IE045 Write-Off Notification
 
-#### UPDATED
+### UPDATED
 
 | Path                       | Description                                                                     |
 |----------------------------|---------------------------------------------------------------------------------|
 | GUARANTOR > Identification | has been changed from Optional ('O') to Required ('R') and added > Rule 'R0860' |
 
-### IE056 Rejection From Office Of Departure
+## IE056 Rejection From Office Of Departure
 
-#### UPDATED
+### UPDATED
 
 | Path                                 | Description                                                                             |
 |--------------------------------------|-----------------------------------------------------------------------------------------|
 | TRANSIT OPERATION > Rejection reason | Rule 'C0492' has been changed to rule 'C0495'                                           |
 | FUNCTIONAL ERROR > Error code        | code list 'CL180' has been changed to code list 'CL437' and rule 'R0437' has been added |
 
-#### NEW
+### NEW
 
 | Path                                        | Description                 |
 |---------------------------------------------|-----------------------------|
 | TRANSIT OPERATION > Business rejection type | Rule 'R0852' has been added |
 
-### IE060 Control Decision Notification
+## IE060 Control Decision Notification
 
-#### UPDATED
+### UPDATED
 
 | Path                    | Description                              |
 |-------------------------|------------------------------------------|
 | TRANSIT OPERATION > LRN | Rule 'C0685' has been changed to 'C0467' |
 | TRANSIT OPERATION > MRN | Rule 'C0685' has been changed to 'C0467' |
 
-### IE170 Presentation Notification For The Pre-Lodged Declaration
+## IE170 Presentation Notification For The Pre-Lodged Declaration
 
-#### DELETED
+### DELETED
 
 | Path                                                            | Description                     |
 |-----------------------------------------------------------------|---------------------------------|
 | CONSIGNMENT> DEPARTURE TRANSPORT MEANS > Type of identification | Rule 'B1091' has been deleted . |
 
-#### UPDATED
+### UPDATED
 
 | Path                          | Description                                   |
 |-------------------------------|-----------------------------------------------|
 | CONSIGNMENT> PLACE OF LOADING | Rule 'C0404' has been changed to rule 'C0412' |
 
-#### NEW
+### NEW
 
 | Path                         | Description                 |
 |------------------------------|-----------------------------|
 | CONSIGNMENT> GOODS REFERENCE | Rule 'R0010' has been added |
 
-### IE182 Forwarded Incident Notification To ED
+## IE182 Forwarded Incident Notification To ED
 
-#### DELETED
+### DELETED
 
 | Path                                  | Description                   |
 |---------------------------------------|-------------------------------|
