@@ -2,6 +2,8 @@
 
 ## Message Changes
 
+---
+
 ### IE007 - Arrival Notification
 
 **Deleted**
@@ -16,6 +18,8 @@
 | Key                                                           | Description                                   |
 |---------------------------------------------------------------|-----------------------------------------------|
 | TRADER AT DESTINATION > Communication language at destination | Rule 'R0100' has been changed to rule 'G0100' |
+
+---
 
 ### IE013 - Declaration Amendment
 
@@ -130,6 +134,8 @@
 |--------------------------------------------|-----------------------------------------------------------------|
 | HOUSE CONSIGNMENT > Country of destination | Rule 'E1301' has been deleted and new rule G0002 has been added |
 
+---
+
 ### IE015 - Declaration Data
 
 **Deleted**
@@ -238,6 +244,8 @@
 | ACTIVE BORDER TRANSPORT MEANS > Nationality                                               | Rule 'B1850' and 'B2101' is deleted, Optional ('O') has been changed to Required ('R')                    |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > COMMODITY > GOODS MEASURE > Gross mass | Rule 'B1860', 'B2101', and 'E1109' is deleted, Optional ('O') has been changed to Required ('R')          |
 
+---
+
 ### IE019 Discrepancies
 
 **New**
@@ -252,6 +260,8 @@
 |-----------------------------------|---------------------------------------------------|
 | GUARANTOR > Identification number | Optional ('O') has been changed to Required ('R') |
 
+---
+
 ### IE025 Goods Release Notification
 
 **New**
@@ -260,6 +270,8 @@
 |--------------------------------|-----------------------------|
 | PACKAGING > Type of packages   | Rule 'R0220' has been added |
 | PACKAGING > Number of packages | Rule 'R0219' has been added |
+
+---
 
 ### IE029 Release For Transit
 
@@ -293,6 +305,8 @@
 |-------------------------------|-----------------------------|
 | CONSIGNMENT> PLACE OF LOADING | Rule 'C0410' has been added |
 
+---
+
 ### IE035 Recovery Notification
 
 **Updated**
@@ -306,6 +320,8 @@
 | Path                              | Description                 |
 |-----------------------------------|-----------------------------|
 | GUARANTOR > Identification number | Rule 'R0860' has been added |
+
+---
 
 ### IE043 Unloading Permission
 
@@ -340,6 +356,8 @@
 | HOUSE CONSIGNMENT > Reference number UCR                          | New 'Dependent' field with Rules 'C0502' and 'G0002' has been added           |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > Reference number UCR       | New 'Dependent' field with Rules 'C0502', 'G0002', and 'G0062' has been added |
 
+---
+
 ### IE044 Unloading Remarks
 
 **Deleted**
@@ -366,6 +384,8 @@
 | HOUSE CONSIGNMENT > Reference number UCR                                                | New 'Optional' field has been added with Rule 'G0360'.                           |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > Reference number UCR                             | New 'Optional' field has been added with Rule 'G0360'.                           |
 
+---
+
 ### IE045 Write-Off Notification
 
 **Updated**
@@ -373,6 +393,8 @@
 | Path                       | Description                                                                     |
 |----------------------------|---------------------------------------------------------------------------------|
 | GUARANTOR > Identification | has been changed from Optional ('O') to Required ('R') and added > Rule 'R0860' |
+
+---
 
 ### IE056 Rejection From Office Of Departure
 
@@ -389,6 +411,8 @@
 |---------------------------------------------|-----------------------------|
 | TRANSIT OPERATION > Business rejection type | Rule 'R0852' has been added |
 
+---
+
 ### IE060 Control Decision Notification
 
 **Updated**
@@ -397,6 +421,8 @@
 |-------------------------|------------------------------------------|
 | TRANSIT OPERATION > LRN | Rule 'C0685' has been changed to 'C0467' |
 | TRANSIT OPERATION > MRN | Rule 'C0685' has been changed to 'C0467' |
+
+---
 
 ### IE170 Presentation Notification For The Pre-Lodged Declaration
 
@@ -417,6 +443,8 @@
 | Path                         | Description                 |
 |------------------------------|-----------------------------|
 | CONSIGNMENT> GOODS REFERENCE | Rule 'R0010' has been added |
+
+---
 
 ### IE182 Forwarded Incident Notification To ED
 
