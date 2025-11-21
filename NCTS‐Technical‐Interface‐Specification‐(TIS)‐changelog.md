@@ -219,7 +219,7 @@
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > Street and number                     | Rule **E1104** removed.                                                                |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > Postcode                              | Rule **B1822** and **E1102** removed.                                                  |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > City                                  | Data element removed.                                                                  |
-| HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > Country                               | with code list **CL248** removed.                                                      |
+| HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > Country                               | Code list **CL248** removed.                                                           |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > COMMODITY > Description of goods                | Rule **E1107** removed.                                                                |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > COMMODITY > GOODS MEASURE > Net mass            | Rule **B1805**, **B1862** and **E1109**  removed.                                      |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > PACKAGING > Type of packages                    | Rule **B1919** removed.                                                                |
@@ -435,7 +435,7 @@
 | Path                                 | Description                                         |
 |--------------------------------------|-----------------------------------------------------|
 | TRANSIT OPERATION > Rejection reason | Rule **C0492** changed to rule **C0495**.           |
-| FUNCTIONAL ERROR > Error code        | code list **CL180** changed to code list **CL437**. |
+| FUNCTIONAL ERROR > Error code        | Code list **CL180** changed to code list **CL437**. |
 
 **Added**
 
