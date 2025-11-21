@@ -140,7 +140,7 @@
 | GUARANTEE REFERENCE > Amount to be covered                                    | **Optional ('O')** changed to **Required ('R')**. |
 | GUARANTEE REFERENCE > Currency                                                | **Optional ('O')** changed to **Required ('R')**. |
 
-**New**
+**Added**
 
 | Path                                       | Description       |
 |--------------------------------------------|-------------------|
@@ -273,7 +273,7 @@
 
 ### IE019 Discrepancies
 
-**New**
+**Added**
 
 | Path                              | Description           |
 |-----------------------------------|-----------------------|
@@ -289,7 +289,7 @@
 
 ### IE025 Goods Release Notification
 
-**New**
+**Added**
 
 | Path                           | Description           |
 |--------------------------------|-----------------------|
@@ -324,7 +324,7 @@
 | TRANSIT OPERATION > Communication language at departure | Rule **R0100** changed to **G0100**.               |
 | CONSIGNMENT > PLACE OF LOADING                          | **Required ('R')** changed to **Dependent ('D')**. |
 
-**New**
+**Added**
 
 | Path                           | Description           |
 |--------------------------------|-----------------------|
@@ -340,7 +340,7 @@
 |-----------------------------------|---------------------------------------------------|
 | GUARANTOR > Identification number | **Optional ('O')** changed to **Required ('R')**. |
 
-**New**
+**Added**
 
 | Path                              | Description           |
 |-----------------------------------|-----------------------|
@@ -369,7 +369,7 @@
 | COMMODITY CODE                                                       | Rule **C0153** changed to **C0154**.      |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > Country | Code list **CL248** changed to **CL199**. |
 
-**New**
+**Added**
 
 | Path                                                              | Description                                                                     |
 |-------------------------------------------------------------------|---------------------------------------------------------------------------------|
@@ -399,7 +399,7 @@
 | CONSIGNMENT > TRANSPORT EQUIPMENT > GOODS REFERENCE > Declaration goods item number | **Required ('R')** changed to **Optional ('O')**. |
 | CONSIGNMENT > TRANSPORT EQUIPMENT > SEAL > Identifier                               | **Required ('R')** changed to **Optional ('O')**. |
 
-**New**
+**Added**
 
 | Path                                                                                    | Description                                                                 |
 |-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
@@ -420,7 +420,7 @@
 |----------------------------|---------------------------------------------------|
 | GUARANTOR > Identification | **Optional ('O')** changed to **Required ('R')**. |
 
-**New**
+**Added**
 
 | Path                       | Description           |
 |----------------------------|-----------------------|
@@ -437,7 +437,7 @@
 | TRANSIT OPERATION > Rejection reason | Rule **C0492** changed to rule **C0495**.           |
 | FUNCTIONAL ERROR > Error code        | code list **CL180** changed to code list **CL437**. |
 
-**New**
+**Added**
 
 | Path                                        | Description           |
 |---------------------------------------------|-----------------------|
@@ -471,7 +471,7 @@
 |--------------------------------|-------------------------------------------|
 | CONSIGNMENT > PLACE OF LOADING | Rule **C0404** changed to rule **C0412**. |
 
-**New**
+**Added**
 
 | Path                          | Description           |
 |-------------------------------|-----------------------|
