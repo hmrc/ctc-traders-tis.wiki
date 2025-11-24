@@ -1,5 +1,17 @@
 # Version 1.0 - 20/11/2025
 
+Version 1.0 outlines the differences between NCTS5 and NCTS6 technical specifications. 
+Please note that the majority of changes relate to the removal of NCTS 5 transitional period 
+rules which have been defunct since the move to NCTS 5 final state rules on the 21st of January 2025.
+
+Please do review the differences and identify where a change is immaterial to the NCTS 5 final state rules 
+(requiring no action on your part) and where a change may require a slight change of approach. HMRC has previously 
+issued an IE015 comparison table providing more detail on these changes in the IE015. The table below provides a 
+detailed comparison of the differences between Phase 5 and Phase 6 data elements, organized by message type.
+
+If you have any further questions about the changes, please submit these for review at tech clinic or to Software 
+Development Support Team (SDST).
+
 ## Message Changes
 
 ---
