@@ -48,6 +48,7 @@ Development Support Team (SDST).
 |
 | DEPARTURE TRANSPORT MEANS                                                              | Rules **B1890** and **B1891** removed.                                                |
 | COUNTRY OF ROUTING OF CONSIGNMENT                                                      | Rule **B1848** removed.
+|
 | ACTIVE BORDER TRANSPORT MEANS                                                          | Rules **B1806** and **E1406** removed. 
 |
 | PLACE OF LOADING                                                                       | Rule **B1893** removed.                                                               |
