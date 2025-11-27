@@ -22,7 +22,7 @@ Development Support Team (SDST).
 
 | Key                               | Description                 |
 |-----------------------------------|-----------------------------|
-| CONSIGNMENT > INCIDENT            | Data group fully removed. |
+| CONSIGNMENT > INCIDENT            | Data element fully removed. |
 | TRANSIT OPERATION > Incident Flag | Data element fully removed. |
 
 **Changed**
@@ -39,18 +39,12 @@ Development Support Team (SDST).
 
 | Path                                                                                   | Description                                                                           |
 |----------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
-| MESSAGE > Correlation Identifier                                                       | Rule **B1833** removed.   
-|
-| CUSTOMS OFFICE OF EXIT FOR TRANSIT (DECLARED)                                          | Rule **B1966** removed.    
-|                                                        
-| CONSIGNEE                                                                              | Rule **B1823** removed.                                                               |
-| LOCATION OF GOODS                                                                      | Rule **B1804** removed.
-|
 | DEPARTURE TRANSPORT MEANS                                                              | Rules **B1890** and **B1891** removed.                                                |
-| COUNTRY OF ROUTING OF CONSIGNMENT                                                      | Rule **B1848** removed.
-|
-| ACTIVE BORDER TRANSPORT MEANS                                                          | Rules **B1806** and **E1406** removed. 
-|
+| ACTIVE BORDER TRANSPORT MEANS                                                          | Rules **B1806** and **E1406** removed.                                                |
+| CUSTOMS OFFICE OF EXIT FOR TRANSIT (DECLARED)                                          | Rule **B1966** removed.                                                               |
+| CONSIGNEE                                                                              | Rule **B1823** removed.                                                               |
+| LOCATION OF GOODS                                                                      | Rule **B1804** removed.                                                               |
+| COUNTRY OF ROUTING OF CONSIGNMENT                                                      | Rule **B1848** removed.                                                               |
 | PLACE OF LOADING                                                                       | Rule **B1893** removed.                                                               |
 | PLACE OF UNLOADING                                                                     | Rule **B1858** removed.                                                               |
 | PREVIOUS DOCUMENT                                                                      | Rule **E1301** removed.                                                               |
@@ -76,6 +70,7 @@ Development Support Team (SDST).
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > PREVIOUS DOCUMENT                               | Rules **B1000** and **E1401** removed.                                                |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > SUPPORTING DOCUMENT                             | Rule **E1407** removed.                                                               |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > ADDITIONAL REFERENCE                            | Rule **E1407** removed.                                                               |
+| MESSAGE > Correlation Identifier                                                       | Rule **B1833** removed.                                                               |
 | TRANSIT OPERATION > Declaration type                                                   | Rule **B1922** removed.                                                               |
 | CUSTOMS OFFICE OF TRANSIT (DECLARED) > Reference number                                | Rule **B1813** removed.                                                               |
 | CUSTOMS OFFICE OF TRANSIT (DECLARED) > Arrival date and time (estimated)               | Rules **B1831** and **B1904** removed.                                                |
