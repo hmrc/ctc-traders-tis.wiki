@@ -1,3 +1,9 @@
+# Update Message types format
+
+- Remove '-' to signify hierarchy in messages 
+- Add collapsible parents in message hierarchy 
+- Split messages to an individual page rather than a single large page
+
 # Version 1.0 - 20/11/2025
 
 Version 1.0 outlines the differences between NCTS5 and NCTS6 technical specifications.
