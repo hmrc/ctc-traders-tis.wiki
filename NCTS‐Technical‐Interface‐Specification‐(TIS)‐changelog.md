@@ -4,7 +4,7 @@
 - Add collapsible parents in message hierarchy 
 - Split messages to an individual page rather than a single large page
 
-# Version 1.0 - 20/11/2025
+# Version 1.0 - 24/11/2025
 
 Version 1.0 outlines the differences between NCTS5 and NCTS6 technical specifications.
 Please note that the majority of changes relate to the removal of NCTS 5 transitional period
