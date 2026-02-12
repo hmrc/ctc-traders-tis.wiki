@@ -1,4 +1,4 @@
-# Version 1.1 - 21/01/2026  Update Message types format
+# Version 1.1 - 21/01/2026
 
 - Remove '-' to signify hierarchy in messages 
 - Add collapsible parents in message hierarchy 
