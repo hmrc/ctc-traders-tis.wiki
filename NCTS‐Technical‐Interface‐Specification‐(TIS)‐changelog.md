@@ -1,3 +1,9 @@
+# Version 1.2 - 25/02/2026
+
+- Index to rules have been added
+- Rule formatting has been adjusted to have indentation
+- Rules have been separated into individual pages rather than a single large page
+
 # Version 1.1 - 21/01/2026
 
 - Remove '-' to signify hierarchy in messages 
