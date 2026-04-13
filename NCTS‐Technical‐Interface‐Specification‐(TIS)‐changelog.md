@@ -1,9 +1,9 @@
 # Version 1.3 - 13/04/2026
 
-- Phase 6 - Known Error Log have been updated
-- Business Rule - BR20101 have been added
+- Phase 6 - [Known Error Log](https://developer.service.hmrc.gov.uk/guides/ctc-traders-tis/documentation/phase6-kel.html#phase-6-kel-known-error-log) have been updated
+- Business Rule [BR20101](https://developer.service.hmrc.gov.uk/guides/ctc-traders-tis/documentation/error-codes.html#business-rules)  have been added
 - Broken link in TAD printing guidelines have been fixed
-- UK speficic rules page have been updated
+- [UK speficic rules](https://developer.service.hmrc.gov.uk/guides/ctc-traders-tis/documentation/uk-specific-rules.html#uk-specific-rules) page have been updated
 
 
 # Version 1.2 - 25/02/2026
