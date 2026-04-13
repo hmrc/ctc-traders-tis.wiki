@@ -1,3 +1,11 @@
+# Version 1.3 - 13/04/2026
+
+- Phase 6 - Known Error Log have been updated
+- Business Rule - BR20101 have been added
+- Broken link in TAD printing guidelines have been fixed
+- UK speficic rules page have been updated
+
+
 # Version 1.2 - 25/02/2026
 
 - Index to rules have been added
