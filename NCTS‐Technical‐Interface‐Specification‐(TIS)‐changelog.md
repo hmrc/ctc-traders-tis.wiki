@@ -68,13 +68,7 @@ Development Support Team (SDST).
 | ACTIVE BORDER TRANSPORT MEANS > Type of identification                                 | Rule **B1838** and **B2101** removed.                                                 |
 | ADDITIONAL INFORMATION                                                                 | Rule **E1301** removed.                                                               |
 | ADDITIONAL REFERENCE                                                                   | Rule **E1301** removed.                                                               |
-| CONSIGNEE                                                                              | Rule **B1823** removed.                                                               |
-| CONSIGNEE > ADDRESS > City                                                             | Data element removed.                                                                 |
-| CONSIGNEE > ADDRESS > Country                                                          | Data element removed and code list **CL248** removed.                                 |
-| CONSIGNEE > ADDRESS > Postcode                                                         | Data element removed and Rule **B1822** and **E1102** removed.                        |
-| CONSIGNEE > ADDRESS > Street and number                                                | Data element removed and Rule **E1104** removed.                                      |
-| CONSIGNEE > Identification number                                                      | Data element removed and Rule **R0851** removed.                                      |
-| CONSIGNEE > Name                                                                       | Data element removed and Rule **B1821** and **E1104** removed.                        |
+| CONSIGNEE                                                                              | Rule **B1823** removed.                                                               |                        |
 | CONSIGNMENT > CONSIGNEE > ADDRESS > Postcode                                           | Rule **E1102** removed.                                                               |
 | CONSIGNMENT > CONSIGNEE > ADDRESS > Street and number                                  | Rule **E1104** removed.                                                               |
 | CONSIGNMENT > CONSIGNEE > Name                                                         | Rule **E1104** removed.                                                               |
@@ -116,6 +110,13 @@ Development Support Team (SDST).
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > COMMODITY CODE                                  | Rule **B1834** removed.                                                               |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE                                       | Data element removed along with rules: **B1820**, **B1877**, **B2400** and **G0001**. |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS                             | Data element removed along with rule **B1821**.                                       |
+| HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > City                      | Data element removed.                                                                 |
+| HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > Country                   | Data element removed and code list **CL248** removed.                                 |
+| HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > Postcode                  | Data element removed and Rule **B1822** and **E1102** removed.                        |
+| HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > ADDRESS > Street and number         | Data element removed and Rule **E1104** removed.                                      |
+| HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > Identification number               | Data element removed and Rule **R0851** removed.                                      |
+| HOUSE CONSIGNMENT > CONSIGNMENT ITEM > CONSIGNEE > Name                                | Data element removed and Rule **B1821** and **E1104** removed.
+|
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > Country of dispatch                             | Rule **B1965** removed.                                                               |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > DANGEROUS GOODS                                 | Rules **E1406** & **C0153** removed.                                                  |
 | HOUSE CONSIGNMENT > CONSIGNMENT ITEM > Declaration type                                | Rule **B1922** removed.                                                               |
