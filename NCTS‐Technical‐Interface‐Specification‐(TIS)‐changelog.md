@@ -1,3 +1,22 @@
+# Version 1.5 - 03/06/2026
+
+- Updated Phase 6 XSDs to ensure we return the appropriate validation errors
+
+| Data Group/Data Item                            | Change               |
+|-------------------------------------------------|----------------------|
+| arrivalDateAndTime                              | Optional -> Required |
+| PlaceOfLoading                                  | Optional -> Required |
+| customsOfficeAtBorderReferenceNumber            | Optional -> Required |
+| ActiveBorderTransportMeans/typeOfIdentification | Optional -> Required |
+| ActiveBorderTransportMeans/identificationNumber | Optional -> Required |
+| DepartureTransportMeans/typeOfIdentification    | Optional -> Required |
+| DepartureTransportMeans/identificationNumber    | Optional -> Required |
+
+# Version 1.4 - 29/05/2026
+
+- Updated UK specific rules GB002 and XI002
+- NCTS ErrorCodes removed business rule BR20101 
+
 # Version 1.3 - 13/04/2026
 
 - Phase 6 - [Known Error Log](https://developer.service.hmrc.gov.uk/guides/ctc-traders-tis/documentation/phase6-kel.html#phase-6-kel-known-error-log) have been updated
