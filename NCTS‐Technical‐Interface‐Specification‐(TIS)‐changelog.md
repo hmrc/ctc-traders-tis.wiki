@@ -1,4 +1,4 @@
-# Version 1.5 - 03/06/2026
+# Version 1.6 - 03/06/2026
 
 - Updated Phase 6 XSDs to ensure we return the appropriate validation errors
 
@@ -12,10 +12,14 @@
 | DepartureTransportMeans/typeOfIdentification    | Optional -> Required |
 | DepartureTransportMeans/identificationNumber    | Optional -> Required |
 
-# Version 1.4 - 29/05/2026
+# Version 1.5 - 29/05/2026
 
 - Updated UK specific rules GB002 and XI002
 - NCTS ErrorCodes removed business rule BR20101 
+
+# Version 1.4 - 20/05/2026
+
+- Added missing hierarchy for IE013 Consignee data item
 
 # Version 1.3 - 13/04/2026
 
