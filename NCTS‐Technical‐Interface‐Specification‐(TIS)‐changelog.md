@@ -1,3 +1,8 @@
+# Version 1.7 - 11/06/2026
+
+- IE013, IE015, IE029: G0002 rule has been removed from HouseConsignment > CountryOfDestination
+- IE057: Codelist has been changed from CL560 to CL570 from Transit Operation > Business rejection type
+
 # Version 1.6 - 03/06/2026
 
 - Updated Phase 6 XSDs to ensure we return the appropriate validation errors
