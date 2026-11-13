@@ -1,3 +1,8 @@
+# Version 1.8 - 24/07/2026
+
+- Removed Out of Scope for IE022 message - [IE022 Message](https://developer.service.hmrc.gov.uk/guides/ctc-traders-tis/documentation/phase-6-messages-types/IE022.html)
+- Added new process flows for IE022 messages [Process Flows](https://developer.service.hmrc.gov.uk/guides/ctc-traders-tis/documentation/process_flows.html#pre-lodgement-message-flows)
+
 # Version 1.7 - 11/06/2026
 
 - IE013, IE015, IE029: G0002 rule has been removed from HouseConsignment > CountryOfDestination
